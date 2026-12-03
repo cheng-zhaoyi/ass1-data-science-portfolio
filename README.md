@@ -32,7 +32,7 @@ To reproduce the analysis, download the datasets from the official CDC sources l
 
 Source code and the full project write-up:
 
-[ data-science-project ](https://github.com/cheng-zhaoyi/ass1-data-science-project)
+[ ass1-data-science-project ](https://github.com/cheng-zhaoyi/ass1-data-science-project)
 
 ## GitHub Pages
 
