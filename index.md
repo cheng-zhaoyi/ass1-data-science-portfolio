@@ -38,7 +38,7 @@ The state-level analysis uses 54 valid records from 2021. After data cleaning an
 
 **Project status:** ✅ completed
 
-**Source code & full write-up:** [data-science-project](https://github.com/cheng-zhaoyi/data-science-project)
+**Source code & full write-up:** [ass1-data-science-project](https://github.com/cheng-zhaoyi/ass1-data-science-project)
 
 ---
 
